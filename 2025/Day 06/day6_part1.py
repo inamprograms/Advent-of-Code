@@ -1,4 +1,4 @@
-with open("D:/Git Hub Repos/Advent of Code/2025/data.txt", "r" ) as file:
+with open("data.txt", "r" ) as file:
     problems = file.read().strip().splitlines()
     
     numbers = [ list(map(int, nums.split())) for nums in problems[:len(problems) - 1]]

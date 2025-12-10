@@ -56,7 +56,3 @@ with open("data.txt", "r") as file:
             if position == 0:
                 count += 1
 print(count)
-
-# Use a simple data structure such as an array or a stack to keep track of the dial's position after each rotation.
-# Iterate through the sequence of rotations and apply each rotation to the dial's position.
-# Count the number of times the dial points at 0 and return the result as the password.

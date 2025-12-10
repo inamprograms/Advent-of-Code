@@ -1,7 +1,7 @@
 from collections import deque 
 
 grid = []
-with open("D:/Git Hub Repos/Advent of Code/2025/data.txt", "r") as file:
+with open("data.txt", "r") as file:
     for line in file:
         grid += [list(line.strip())]
 

@@ -1,7 +1,7 @@
 ranges = []
 ids = []
 ranges_apart = set()
-with open("D:/Git Hub Repos/Advent of Code/2025/data.txt", "r" ) as file:
+with open("data.txt", "r" ) as file:
     ranges = file.read()
 
 ranges = [list(map(int, range_.split('-'))) for range_ in ranges.splitlines()]

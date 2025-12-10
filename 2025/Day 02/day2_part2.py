@@ -1,6 +1,3 @@
-# Brute force again. Just try all possible numbers. In part 1, we try splitting each number in half, and 
-# in part 2 we try all factors of the number's length (and, in keeping with the brute force theme, compute 
-# those factors in the simplest way possible). This actually takes a few seconds for part 2, but that's tolerable.
 ranges = []
 with open("data.txt", "r") as file:
     for line in file:

@@ -1,7 +1,3 @@
-# # I did brute force for part 1, and dynamic programming for part 2. The idea for the dynamic programming is that you can write a recursive brute force where you keep track of which digit you are considering and how many digits you've turned on so far. Then if you memoize that you get an efficient solution.
-
-# # I had a couple issues today; wrong answer on part 1 (I misread and thought the digits had to be adjacent), and spent some time debugging on part 2 (initially I forgot to force it to use all 12 digits).
-
 # import sys
 # from collections import defaultdict, Counter
 

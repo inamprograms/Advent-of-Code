@@ -1,5 +1,5 @@
 grid = []
-with open("../data.txt", "r") as file:
+with open("data.txt", "r") as file:
     for line in file:
         grid.append(list(line.strip()))
       
