@@ -33,7 +33,7 @@ Join my Advent of Code 2026 private leaderboard:
 
 **Leaderboard Code:** `3225573-1186575a`
 
-[Join the Leaderboard](https://adventofcode.com/2026/leaderboard/private/view/3225573)
+[View Leaderboard](https://adventofcode.com/2026/leaderboard/private/view/3225573?view_key=0432dcd6)
 
 
 ### 2026 Solutions
