@@ -27,6 +27,15 @@ My approach:
 
 The goal is to learn, improve, and understand how to solve problems effectively.
 
+### Private Leaderboard
+
+Join my Advent of Code 2026 private leaderboard:
+
+**Leaderboard Code:** `3225573-1186575a`
+
+[Join the Leaderboard](https://adventofcode.com/2026/leaderboard/private/view/3225573)
+
+
 ### 2026 Solutions
 
 | Day | Challenge | Part 1 | Part 2 |
