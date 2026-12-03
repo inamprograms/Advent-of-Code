@@ -41,6 +41,7 @@ Join my Advent of Code 2026 private leaderboard:
 | Day | Challenge | Part 1 | Part 2 |
 |:---:|:---|:---:|:---:|
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [code](./2026/Day%201%20Dusty%20Shed/part1.py) | [code](./2026/Day%201%20Dusty%20Shed/part2.py) |
+| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [code](./2026//Day%202%20Fulminating%20Farmland/part1.py) | [code](./2026/Day%202%20Fulminating%20Farmland/part2.py) |
 
 More solutions will be added as I progress through the event.
 
